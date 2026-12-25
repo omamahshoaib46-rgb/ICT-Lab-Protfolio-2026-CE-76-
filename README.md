@@ -6,7 +6,7 @@
 
 **Department:**Computer Engineering
 
-**Course:**Information and Communication Technology
+**Course: **Information and Communication Technology
 
 ## About Protfolio
 
