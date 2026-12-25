@@ -18,6 +18,6 @@ This protfolio contains MS World , Excel and Snap.
 
 ## Excel
 
-- ** Lab Task 2(i) **: Basic spreadsheets, data entry and fundamental formulae(SUM, AVERAGE, MAX, MIN)
+- ** Lab Task 2(i) ** : Basic spreadsheets, data entry and fundamental formulae(SUM, AVERAGE, MAX, MIN)
 
-- ** Lab Task 2(ii): Advanced functions(IF conditions) and data visualization(Charts)
+- ** Lab Task 2(ii) ** : Advanced functions(IF conditions) and data visualization(Charts)
